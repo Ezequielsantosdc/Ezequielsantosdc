@@ -30,7 +30,7 @@ Sou profissional de Tecnologia da Informação, com experiência em gestão, pla
 
 
 
-Meu foco técnico está na transformação de dados operacionais em indicadores claros, automações, produtos analíticos e soluções digitais aplicáveis a operações reais. Os projetos deste perfil usam dados sintéticos e têm finalidade autoral e educacional.
+Meu foco técnico está na transformação de dados operacionais em indicadores claros, automações, produtos analíticos e soluções digitais aplicáveis a operações reais. 
 
 
 
@@ -103,8 +103,7 @@ Pós-Graduação Lato Sensu:
 Graduação:
 
 • Bacharel em Administração de Empresa;
-• Bacharel em Engenharia da Computação;
-• Ciências militares (R/2).
+• Bacharel em Engenharia da Computação.
 
 
 ## O que estou construindo
