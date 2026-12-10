@@ -26,7 +26,7 @@
 
 
 
-Sou profissional de gestão com experiência em planejamento, operações logísticas, liderança de equipes e melhoria contínua. Atualmente atuo como **Gerente de Planejamento e Transporte no Exército Brasileiro**, conectando processos, pessoas e tecnologia para apoiar decisões mais eficientes e orientadas por dados.
+Sou profissional de Tecnologia da Informação, com experiência em gestão, planejamento e operações. Atuo na integração entre tecnologia, dados e processos, desenvolvendo soluções digitais voltadas à automação, análise de dados e otimização operacional.
 
 
 
@@ -86,14 +86,25 @@ Dashboard em **Streamlit** para visibilidade de entregas, análise de OTIF, indi
 
 
 
-- Mestrado Profissional em Novas Tecnologias Digitais na Educação
-- 
-- Pós-graduação em Gestão Pública, Analytics e Business Intelligence, Gestão de Projetos, Gestão Empresarial e Gestão de Logística
-- 
-- Bacharelado em Administração de Empresas
-- 
-- Bacharelado em Engenharia da Computação
-- 
+Pós-Graduação Strictu Sensu:
+
+• Mestrado Profissional em Novas Tecnologias Digitais na Educação.
+
+Pós-Graduação Lato Sensu:
+
+• Esp em Docência;
+• Esp em Gestão Pública;
+• Esp em Analytics e Business Intelligence;
+• MBA em Logística e Comércio Exterior com Ênfase em Gestão Estratégica;
+• MBA em Gestão de Projetos;
+• MBA em Gestão Empresarial;
+• MBA em Gestão de Logística.
+
+Graduação:
+
+• Bacharel em Administração de Empresa;
+• Bacharel em Engenharia da Computação;
+• Ciências militares (R/2).
 
 
 ## O que estou construindo
