@@ -1,47 +1,118 @@
 <div align="center">
 
+
+
 # Ezequiel Santos da Conceição
 
-### Gestão, Logística, Dados e Transformação Digital
 
-[LinkedIn](https://www.linkedin.com/in/ezequiel-santos-da-concei%C3%A7%C3%A3o-b0a82651/) · [ORCID](https://orcid.org/0009-0001-3160-6609) · [Lattes](http://lattes.cnpq.br/7518357315954317)
+
+### Gestão, logística, dados e transformação digital
+
+
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ezequiel-santos-da-concei%C3%A7%C3%A3o-b0a82651/)
+
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0001--3160--6609-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0001-3160-6609)
+
+[![Lattes](https://img.shields.io/badge/Lattes-Currículo-2E7D32?style=for-the-badge)](http://lattes.cnpq.br/7518357315954317)
+
+
 
 </div>
+
+
 
 ## Sobre mim
 
+
+
 Sou profissional de gestão com experiência em planejamento, operações logísticas, liderança de equipes e melhoria contínua. Atualmente atuo como **Gerente de Planejamento e Transporte no Exército Brasileiro**, conectando processos, pessoas e tecnologia para apoiar decisões mais eficientes e orientadas por dados.
 
-Tenho especial interesse em projetos que transformem dados operacionais em indicadores claros, processos mais simples e resultados mensuráveis.
 
-## Áreas de atuação
 
-- Planejamento e operações logísticas
-- Gestão de transporte e rastreabilidade
-- Indicadores de desempenho e Business Intelligence
-- Gestão de projetos e melhoria contínua
-- Transformação digital aplicada a operações
-- Liderança, gestão de equipes e desenvolvimento de pessoas
+Meu foco técnico está na transformação de dados operacionais em indicadores claros, automações, produtos analíticos e soluções digitais aplicáveis a operações reais. Os projetos deste perfil usam dados sintéticos e têm finalidade autoral e educacional.
 
-## Ferramentas e conhecimentos
 
-**Power BI** · **MicroStrategy** · **Looker Studio** · **Python** · **Lean Six Sigma** · **Scrum** · **Kanban**
+
+## Competências técnicas
+
+
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square)
+
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=111111)
+
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+
+
+
+**Domínios:** planejamento e operações logísticas · gestão de transporte · KPIs e Business Intelligence · otimização de rotas · automação · melhoria contínua · gestão de projetos · liderança de equipes.
+
+
+
+## Portfólio autoral
+
+
+
+### [KPI Analytics API](https://github.com/Ezequielsantosdc/kpi-analytics-api)
+
+API REST em **FastAPI** para consulta de indicadores operacionais, com validação via **Pydantic**, testes com **Pytest**, documentação OpenAPI e execução com **Docker**.
+
+
+
+### [Route Optimizer Lab](https://github.com/Ezequielsantosdc/route-optimizer-lab)
+
+Laboratório em **Python** que implementa uma heurística de vizinho mais próximo para apoiar a construção de rotas, com `dataclass`, teste automatizado e exemplos didáticos.
+
+
+
+### [Logistics Control Tower](https://github.com/Ezequielsantosdc/logistics-control-tower)
+
+Dashboard em **Streamlit** para visibilidade de entregas, análise de OTIF, indicadores operacionais e identificação de remessas em risco a partir de dados sintéticos.
+
+
 
 ## Formação
 
+
+
 - Mestrado Profissional em Novas Tecnologias Digitais na Educação
+- 
 - Pós-graduação em Gestão Pública, Analytics e Business Intelligence, Gestão de Projetos, Gestão Empresarial e Gestão de Logística
+- 
 - Bacharelado em Administração de Empresas
+- 
 - Bacharelado em Engenharia da Computação
+- 
 
-## O que você encontrará aqui
 
-Este perfil está em evolução. Estou organizando projetos, estudos e experimentos relacionados a **dados, indicadores, automação, logística e gestão**, com foco em aplicações práticas e aprendizado contínuo.
+## O que estou construindo
 
-Se você trabalha com operações, tecnologia, dados ou transformação digital, será um prazer trocar experiências.
+
+
+Projetos, estudos e experimentos que aproximam **tecnologia, dados e operações**, com documentação, testes e foco em aprendizado contínuo. Se você trabalha com tecnologia, dados, logística ou transformação digital, será um prazer trocar experiências.
+
+
 
 <div align="center">
 
+
+
 **Planejamento claro. Dados úteis. Operações melhores.**
 
+
+
 </div>
+
+
+
