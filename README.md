@@ -6,7 +6,7 @@
 
 
 
-### Gestão, logística, dados e transformação digital
+### Engenharia de Computação, Tecnologia, Desenvolvimento e Dados
 
 
 
