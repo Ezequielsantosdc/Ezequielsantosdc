@@ -68,17 +68,33 @@ Laboratório visual e interativo de **Arquitetura de Computadores**. Escreva ass
 
 O projeto combina **React, TypeScript, Vite e GitHub Actions**, com assembler próprio, testes automatizados, rewind de ciclos, exemplos didáticos e deploy contínuo no GitHub Pages. [Testar online](https://ezequielsantosdc.github.io/CPUPlayground/) · [Ver código-fonte](https://github.com/Ezequielsantosdc/CPUPlayground)
 
+### [Supply Chain Risk Radar](https://github.com/Ezequielsantosdc/supply-chain-risk-radar)
+
+Radar interativo e explicável para priorizar riscos em embarques logísticos, transformando sinais operacionais em uma visão clara de criticidade e tomada de decisão.
+
 ### [KPI Analytics API](https://github.com/Ezequielsantosdc/kpi-analytics-api)
 
 API REST em **FastAPI** para consulta de indicadores operacionais, com validação via **Pydantic**, testes com **Pytest**, documentação OpenAPI e execução com **Docker**.
 
-### [Route Optimizer Lab](https://github.com/Ezequielsantosdc/route-optimizer-lab)
-
-Laboratório em **Python** que implementa uma heurística de vizinho mais próximo para apoiar a construção de rotas, com `dataclass`, teste automatizado e exemplos didáticos.
-
 ### [Logistics Control Tower](https://github.com/Ezequielsantosdc/logistics-control-tower)
 
 Dashboard em **Streamlit** para visibilidade de entregas, análise de OTIF, indicadores operacionais e identificação de remessas em risco a partir de dados sintéticos.
+
+### [Operations KPI CLI](https://github.com/Ezequielsantosdc/operations-kpi-cli)
+
+CLI para calcular **OTIF, lead time e taxa de atraso**, aproximando indicadores operacionais do uso cotidiano em fluxos de análise e gestão.
+
+### [Data Quality Gate](https://github.com/Ezequielsantosdc/data-quality-gate)
+
+Validador de qualidade para CSVs operacionais e pipelines de dados, ajudando a detectar inconsistências antes que elas contaminem relatórios e decisões.
+
+### [Demand Forecast Lab](https://github.com/Ezequielsantosdc/demand-forecast-lab)
+
+Laboratório com baseline explicável de previsão de demanda para operações, combinando análise, modelagem inicial e interpretação dos resultados.
+
+### [Route Optimizer Lab](https://github.com/Ezequielsantosdc/route-optimizer-lab)
+
+Laboratório em **Python** que implementa uma heurística de vizinho mais próximo para apoiar a construção de rotas, com `dataclass`, teste automatizado e exemplos didáticos.
 
 
 ## Formação
