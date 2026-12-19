@@ -62,24 +62,23 @@ Meu foco técnico está na transformação de dados operacionais em indicadores 
 
 ## Portfólio autoral
 
+### [CPU Playground — CPU didática ciclo a ciclo](https://ezequielsantosdc.github.io/CPUPlayground/)
 
+Laboratório visual e interativo de **Arquitetura de Computadores**. Escreva assembly RISC-V simplificado e acompanhe, diretamente no navegador, uma CPU de pipeline com cinco estágios — **Fetch, Decode, Execute, Memory e Write-back** — enquanto registradores, memória, cache, hazards, stalls, forwarding e branches mudam a cada ciclo.
+
+O projeto combina **React, TypeScript, Vite e GitHub Actions**, com assembler próprio, testes automatizados, rewind de ciclos, exemplos didáticos e deploy contínuo no GitHub Pages. [Testar online](https://ezequielsantosdc.github.io/CPUPlayground/) · [Ver código-fonte](https://github.com/Ezequielsantosdc/CPUPlayground)
 
 ### [KPI Analytics API](https://github.com/Ezequielsantosdc/kpi-analytics-api)
 
 API REST em **FastAPI** para consulta de indicadores operacionais, com validação via **Pydantic**, testes com **Pytest**, documentação OpenAPI e execução com **Docker**.
 
-
-
 ### [Route Optimizer Lab](https://github.com/Ezequielsantosdc/route-optimizer-lab)
 
 Laboratório em **Python** que implementa uma heurística de vizinho mais próximo para apoiar a construção de rotas, com `dataclass`, teste automatizado e exemplos didáticos.
 
-
-
 ### [Logistics Control Tower](https://github.com/Ezequielsantosdc/logistics-control-tower)
 
 Dashboard em **Streamlit** para visibilidade de entregas, análise de OTIF, indicadores operacionais e identificação de remessas em risco a partir de dados sintéticos.
-
 
 
 ## Formação
